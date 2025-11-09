@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>London</title>
+
+    <style>
+/* ----- Custom layout for this article only ----- */
+/* Base typography */
+body {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: #111;
+  background: white;
+  margin: 0;
+  padding: 60px 15%;
+  line-height: 1.6;
+}
+
+/* Top navigation */
+.nav-links {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  font-family: monospace;
+  margin-bottom: 40px;
+}
+.nav-links a {
+  color: #111;
+  text-decoration: none;
+  letter-spacing: 0.05em;
+}
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Headline area */
+.headline-section {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;  /* or center for vertical balance */
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+.headline-text {
+  display: flex;
+  flex-direction: column;
+  text-align: justify;
+  text-align-last: center;
+  font-family: monospace;
+  flex: 1;
+  max-width: 55%;
+}
+
+.headline-section h1 {
+  font-size: 2.3rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.3;
+  margin: 0 0 20px 0;
+}
+
+/* Right-side video */
+.headline-media {
+  flex: 0 0 40%;
+  align-content: end;
+}
+
+.headline-video {
+  width: 100%;         /* fill full width of right column */
+  height: auto;
+  object-fit: cover;
+}
+
+.headline-media figcaption {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.5em;
+    text-align: center;
+  color: #666;
+  margin-top: 0.25em;
+}
+
+.subheadline {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1rem;
+  opacity: 0.85;
+}
+.author {
+  margin-top: 25px;
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  opacity: 0.6;
+}
+
+.button-with-caption {
+  display: inline-flex;       /* Keeps button and caption neatly grouped */
+  flex-direction: column;     /* Places caption below button */
+  align-items: center;        /* Centers caption horizontally */
+}
+
+.button-caption {
+  margin-top: 6px;            /* Space between button and caption */
+  font-size: 0.4rem;         /* Small text */
+  color: #777;                /* Subtle grey color */
+  text-align: center;
+}
+
+/* Listen + Read button */
+  .listen-btn {
+      margin-top: 20px;
+      background: white;
+      border: 1px solid #111;
+      border-radius: 999px;
+      padding: 10px 25px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: 0.3s;
+      display: inline-flex;
+      align-self: center;
+        justify-content: center; /* centers icon+text horizontally */
+        align-items: center;      /* centers vertically */
+        gap: 15px; /
+    }
+    .listen-btn:hover {
+      background: #111;
+      color: white;
+    }
+
+    .icon {
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    }
+
+/* Divider */
+.divider {
+  border: none;
+  border-top: 1px solid #111;
+  margin: 50px 0;
+}
+
+/* Wrapper for the article layout */
+.article-body {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 0;
+}
+
+/* Left column: images */
+.article-body .inline-img {
+  flex: 0 0 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.article-body .inline-img img {
+  width: 100%;
+  height: auto;
+  object-fit: fill;
+}
+
+.article-text {
+ width: 100%;
+  flex-direction: column;
+}
+
+/* Right column: text */
+.article-body p {
+  flex: 1;
+  margin-bottom: 1.5em;
+  text-align: justify;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Optional: make layout stack on small screens */
+@media (max-width: 900px) {
+  .article-body {
+    flex-direction: column;
+  }
+  .article-body .inline-img {
+    flex: none;
+    width: 100%;
+  }
+}
+</style>
+
+  </head>
+
+  <body>
+    <nav class="nav-links">
+      <a href="../index.html" class="prev">← MAP</a>
+    </nav>
+    
+    <audio id="soundscape" src="../audio/jasmine.mp3" autoplay loop></audio>
+
+    <main>
+      <section class="headline-section">
+        <div class="headline-text">
+        <h1>NO FOUR WALLS</h1>
+        
+        <p class="subheadline">
+          An exploration into the fruitful commercial landscape of Black British marketplaces.
+        </p>
+
+        <p class="author">BY JASMINE AMELIA DOVE</p>
+
+        
+</div>
+        
+            <figure class="headline-media">
+  <div class="button-with-caption">
+    <button id="toggleSound" class="listen-btn">
+      <span class="icon">▶</span>
+      <span class="label">LISTEN + READ</span>
+    </button>
+    <p class="button-caption">STROLLING RIDLEY ROAD’S MARKET</p>
+  </div>
+</figure>
+        </div>
+</section>
+      
+
+      <hr class="divider" />
+
+      <section class="article-body">
+        <div class="inline-img">
+        <figure>
+          <img src="../visuals/xx4walls.png" alt="Market scene in Lagos">
+        </figure>
+        <figure>
+          <img src="../visuals/theblackpound.png" alt="Textiles and fabrics">
+        </figure>
+        <figure>
+          <img src="../visuals/x4walls.png" alt="Textiles and fabrics">
+        </figure>
+        <figure>
+          <img src="../visuals/jasmine4.png" alt="Textiles and fabrics">
+        </figure>
+        <figure>
+          <img src="../visuals/jasmine5.png" alt="Textiles and fabrics">
+        </figure>
+        <figure>
+          <img src="../visuals/jasmine6.png" alt="Textiles and fabrics">
+        </figure>
+        <figure>
+          <img src="../visuals/jasmine7.png" alt="Textiles and fabrics">
+        </figure>
+        </div>
+
+        <div class="article-text">
+        <p>
+         Black British commerce operates in a different space. It is most often active in the absence of four walls;
+it is less business and more organism, it forms a complete body when compounded into a collective of
+individual parts. Its product is laid amongst metal poles, tin roofs; metal legs are wrapped in fiberglass,
+scarves when gales arrive. The Black community has established a network within tables and open
+spaces to replicate the commercial exchanges of Home. Cloth, starchy fruits, brocade fabrics, and beads
+carry with them the makeup of a visual identity that has pertained throughout the history of the Black
+diaspora. Fish shares commonplace with wax cloth; the pink flesh still clinging to stripped bones shares
+its same bleeding hue with a roll of Senegalese bazin 10 yards to its right. 
+        </p>
+        <p>
+          The Black community in western spaces has had a model of commerce that exists on legs, it moves, it's
+not fixed, and is malleable. It finds itself waxing and waning, finding its feet in different areas, opposed to
+red bricked buildings, columned and painted with carpets, littered with feet that are attached to suited
+bodies employed with vacuums in hand to excavate dirt and imperfections. Black commerce struggles to
+find its way into buildings, but as a community, its ability to surpass blockages and systemic interception
+defies the all-consuming narrative of suffering and endurance. Marketplaces, in their material
+configuration, defy segregation, walls, and borders; they are a centralised place for the black pound to
+circulate, for discourse to spread with ease. The spending power within its community finds pathways to
+encourage the visual and symbolic dialogue of home countries and sustain its space.
+        </p>
+
+        <p>
+         There is no door to a market. There is no signage on a person that determines their validity to enter. The
+weight that is found in a person's pocket doesn’t contain their right to enter; nobody will dress you with
+conclusions, judgments by what is on your back. There are invitations; on the tables, on the hooks, strung
+upon maidens. Hidden in plain sight, there are texts desired to be taken home and marinated upon,
+imprinted in fabrics commonly pronounced in wax print cloths, sourced from Nigeria and Ghana, that find
+home on the streets of British marketplaces. These textiles actively discuss with the consumer; the
+iconography contemplates development, modernity, and aspirations for the future. These textiles
+contribute to processes of development by visually communicating the aspirations of marginalized
+populations. Marketplaces defy the notion that excellence and intelligence can be circulated outside an
+esteemed red brick institution; it fights the western notion that civilisation and betterment exists within
+insulated structures that breed ideas from esteemed minds.
+        </p>
+
+        <p>
+          In these trading spaces where homeland textiles are circulated amidst its diaspora, the coin that is
+placed into the pockets of vendors is being swallowed by a drain that feeds the insatiable hunger of
+gentrification. On Ridley Road market, Errol Beckford, a vinyl and CD vendor, speaks on the subject: “It's
+like, say you go to an African safari, right? And you see this guy in a big helicopter, and he goes like that”
+he cocks a pretend rifle, and shoots,
+“You see the animal running. That animal will be running. But only for
+a period of time, and that's how I see it so far.
+” Errol speaks beneath the gaze of his records. Their covers
+form a vast constellation of Black musical legends: Bob Marley, Gil Scott-Heron, Lee “Scratch” Perry. Each
+face sealed in light, small monuments of resistance, their stillness dense with endurance. Among them,
+Errol gathers their echoes, standing firm against the slow erasure that creeps through the market.
+        </p>
+
+        <p>
+         It seems that the money that is exchanged amongst black hands, despite feeding cultural third spaces
+and stimulating the inherited tradition of culture, isn't enough to justify the ground space of their
+existence. Marketplaces are placed at the feet of developers and baited under the label of 'opportunity
+sites'. Vendors are veiled by the faux promise of preservation plans and bled out by regulations and
+heightened taxes. These market places that are formed in the wake of exorcism are replaced by clinical
+towers of houses built in the aestheticised allure of the people that make the area, yet are unaffordable
+and uninhabitable to them. "When I walk down the market, especially on a sunny day, and the light reflects
+off everything, vibrant colours, you feel so much more alive, and part of something. If you walk into M&S,
+everything's sealed off in little containers. And you could be on the Starship Enterprise." Barnaby Hoskin is
+an artist at Ridley Road studios, he takes up space in a set of studios, occupied by ceramicists,
+photographers, and fashion designers all brought to the space due to its previous negligence as a
+desirable retail space in London and now facing the impending eviction for the antithesis. "I hope that
+Ridley Road will survive with that sense of visceralness and materiality."
+        </p>
+
+        <p>
+          Yet blackness embraces fluidity and rejects fixedness. The black marketplace is historically a site for
+resistance and can continue to move and manipulate beyond external oppressive forces. These spaces
+cannot be defined by their pressured relationships to governing bodies or be contemplated upon by an
+oppressive definition or a narrative of suffering. They should be celebrated more predominantly as an
+open model of commerce. They extend traditional dialogue, circulate artifacts of home, and centralise
+community.
+        </p>
+        </div>
+        
+      </section>
+    </main>
+    <footer class="footer">
+    <a href="../index.html" class="globe-link">
+    <div class="globe"></div>
+  </a>
+  </footer>
+
+<script src="article.js"></script>
+
+  </body>
+</html>
